@@ -23,7 +23,6 @@ int main() {
         }
         i++;
     }
-
     if (count7 == 3) {
         found = 1;
     }
