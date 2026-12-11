@@ -20,7 +20,6 @@ int main() {
             oddCount++;
         }
     }
-
     cout << "#Even numbers = " << evenCount << endl;
     cout << "#Odd numbers = " << oddCount << endl;
 
