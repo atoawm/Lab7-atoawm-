@@ -24,7 +24,6 @@ double findYComponent(double l1, double l2, double a1, double a2) {
 double pythagoras(double xcomp, double ycomp) {
     return sqrt(xcomp * xcomp + ycomp * ycomp);
 }
-
 void showResult(double result_vec_length, double result_vec_direction) {
     cout << "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%" << endl;
     cout << "Length of the resultant vector = " << result_vec_length << endl;
